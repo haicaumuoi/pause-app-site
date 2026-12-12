@@ -57,7 +57,7 @@ if(preview){
  write('_headers','/*\n  X-Robots-Tag: noindex, nofollow\n')
 }
 function page(title,desc,url,content,post){
- const schema=post&&!preview?'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@type':'BlogPosting',headline:title,description:desc,datePublished:post.publishedAt,author:{'@type':'Person',name:post.author},mainEntityOfPage:url}).replaceAll('<','\\u003c')+'</script>':''
+ const schema=post&&!preview?'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@type':'BlogPosting',headline:title,description:desc,datePublished:post.publishedAt,author:{'@type':post.author==='Pause'?'Organization':'Person',name:post.author},mainEntityOfPage:url}).replaceAll('<','\\u003c')+'</script>':''
  return `<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} · Pause</title><meta name="description" content="${esc(desc)}">
 ${preview?'<meta name="robots" content="noindex,nofollow">':'<link rel="canonical" href="'+url+'">'}
