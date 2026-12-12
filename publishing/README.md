@@ -8,5 +8,4 @@ Cloudflare Pages Free, framework None, project root repository root, output dist
 
     npm ci --prefix publishing --ignore-scripts --no-audit --no-fund && node publishing/build.mjs
 
-    Use a staging branch until the existing domain and analytics migration are approved. Vercel remains on the original static files. Do not point DNS at staging.
-    
+Use a staging branch until the existing domain and analytics migration are approved. Vercel remains on the original static files. Do not point DNS at staging.

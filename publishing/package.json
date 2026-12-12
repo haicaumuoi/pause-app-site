@@ -1,0 +1,8 @@
+{
+  "name": "pause-publishing",
+  "private": true,
+  "dependencies": {
+    "js-yaml": "4.3.2",
+    "marked": "16.4.2"
+  }
+}
