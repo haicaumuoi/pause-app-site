@@ -29,11 +29,18 @@ for(const f of fs.readdirSync(source).sort().filter(f=>f.endsWith('.md'))){
  assert(p.canonicalUrl===base+'/blog/'+p.slug+'/' && p.locale==='en-US',f)
  for(const k of ['title','description','category'])assert(typeof p[k]==='string'&&p[k].trim(),k+' in '+f)
  assert(!posts.some(x=>x.title===p.title||x.description===p.description),f)
+ let figure=''
+ if(p.coverImage){
+  assert(['/img/product-choose-apps.png','/img/product-sigh-break.png'].includes(p.coverImage),f)
+  assert(typeof p.coverImageAlt==='string' && p.coverImageAlt.trim(),f)
+  assert(fs.existsSync(path.join(root,p.coverImage)),f)
+  figure=`<figure><img src="${p.coverImage}" alt="${esc(p.coverImageAlt)}" width="393" height="852" loading="lazy"></figure>`
+ }
  const html=marked.parse(match[2],{walkTokens(t){
   assert(!['html','image'].includes(t.type)&&!(t.type==='heading'&&t.depth===1),'Unsupported markup in '+f)
   if(t.type==='link')assert(/^https:\/\//.test(t.href)&&new URL(t.href).protocol==='https:',f)
  }})
- posts.push({...p,html,date,minutes:Math.ceil(match[2].trim().split(/\s+/).length/220)})
+ posts.push({...p,html:html+figure,date,minutes:Math.ceil(match[2].trim().split(/\s+/).length/220)})
 }
 posts.sort((a,b)=>b.date-a.date)
 const write=(f,s)=>{const dest=path.join(out,f);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,s)}
@@ -57,7 +64,7 @@ if(preview){
  write('_headers','/*\n  X-Robots-Tag: noindex, nofollow\n')
 }
 function page(title,desc,url,content,post){
- const schema=post&&!preview?'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@type':'BlogPosting',headline:title,description:desc,datePublished:post.publishedAt,author:{'@type':post.author==='Pause'?'Organization':'Person',name:post.author},mainEntityOfPage:url}).replaceAll('<','\\u003c')+'</script>':''
+ const schema=post&&!preview?'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@type':'BlogPosting',headline:title,description:desc,datePublished:post.publishedAt,...(post.coverImage?{image:base+post.coverImage}:{}),author:{'@type':post.author==='Pause'?'Organization':'Person',name:post.author},mainEntityOfPage:url}).replaceAll('<','\\u003c')+'</script>':''
  return `<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} · Pause</title><meta name="description" content="${esc(desc)}">
 ${preview?'<meta name="robots" content="noindex,nofollow">':'<link rel="canonical" href="'+url+'">'}
