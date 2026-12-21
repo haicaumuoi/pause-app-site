@@ -1,12 +1,12 @@
 ---
-title: "How to stop doomscrolling when you’re waiting for news"
+title: "How to stop doomscrolling with ADHD while you wait for news"
 slug: "stop-doomscrolling-adhd"
-description: "A way to leave the comments while you wait for an update you actually need, even if you’re worried you’ll forget to check back."
-excerpt: "A way to leave the comments while you wait for an update you actually need, even if you’re worried you’ll forget to check back."
+description: "A practical guide for women with ADHD who need to stay reachable. Save the next check, keep urgent messages available and step away from the feed."
+excerpt: "A practical guide for women with ADHD who need to stay reachable. Save the next check, keep urgent messages available and step away from the feed."
 locale: "en-US"
 author: "Pause"
 publishedAt: "2026-12-12T14:56:01+00:00"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-21"
 status: "published"
 category: "practical advice"
 tags: ["iPhone", "Screen time"]
@@ -18,7 +18,7 @@ secondaryKeywords: []
 searchIntent: "practical advice"
 targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["adhd-app-blockers", "iphone-app-limits"]
-sources: []
+sources: ["https://apps.apple.com/us/app/pause-adhd-screen-time/id6829446555"]
 ctaType: null
 reviewStatus: "approved"
 ---
@@ -40,3 +40,16 @@ Say there’s a storm near your sister’s house and she hasn’t answered your 
 Check the local weather service for her area. Leave urgent alerts on, turn up the ringer and give yourself the length of one small chore away from the footage. Even taking your mug to the sink will do. If you’re in danger yourself, follow local emergency guidance.
 
 When you reach for the phone again, ask yourself what you’re waiting for. If it’s a text from your sister, open Messages.
+
+## Keep the update, skip the comments
+
+For women with ADHD juggling several people’s schedules, a reminder that just says “school” can mean three different things by morning. Put the decision in the reminder too.
+
+| What’s pending | What to save |
+| --- | --- |
+| School closure | “At 7, check the district website. If closed, call Jo about childcare.” |
+| A ride home | “At 4, check Sam’s text. If there’s no reply, call.” |
+
+If the update comes through one person, [let that contact through Focus](https://www.pauseadhd.app/blog/iphone-focus-allow-one-person/). If your hand keeps opening the feed while you wait, try [a one-minute break before social media](https://www.pauseadhd.app/blog/phone-checking/).
+
+We built [Pause](https://apps.apple.com/us/app/pause-adhd-screen-time/id6829446555) so you can put that break on the feed and leave the app carrying the answer alone.

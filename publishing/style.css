@@ -25,3 +25,5 @@ th,td{padding:12px 8px;border-bottom:1px solid #ccd3ca;vertical-align:top;text-a
 th{background:#cbf2d9}
 aside{margin-top:56px;border-top:1px solid #c9cec4}
 @media(max-width:600px){body{font-size:18px}.entry{position:relative;display:block}.entry img{position:absolute;right:0;top:16px;width:48px}.entry small{display:block;padding-right:50px;margin-bottom:20px}table{font-size:15px;table-layout:fixed}th,td{padding:9px 4px}nav a:first-child{font-size:22px}}
+article figure{margin:24px auto;max-width:256px}
+article figure img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 0 0 1px #ccd3ca}
