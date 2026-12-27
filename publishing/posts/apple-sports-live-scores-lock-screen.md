@@ -1,12 +1,12 @@
 ---
-title: "How to hide live scores on your iPhone without unfollowing a team"
+title: "How to remove live scores from your iPhone Lock Screen"
 slug: "apple-sports-live-scores-lock-screen"
-description: "Remove one game from the Lock Screen or stop automatic score updates for a favorite team in Apple Sports. Keep following the teams you care about."
-excerpt: "Remove one game from the Lock Screen or stop automatic score updates for a favorite team in Apple Sports. Keep following the teams you care about."
+description: "Hide one game tonight or stop automatic Live Activities for a team in Apple Sports. You can keep following the team either way."
+excerpt: "Hide one game tonight or stop automatic Live Activities for a team in Apple Sports. You can keep following the team either way."
 locale: "en-US"
 author: "Pause"
 publishedAt: "2026-12-20T01:08:11Z"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-27"
 status: "published"
 category: "iPhone guides"
 tags: ["iPhone", "iPhone guides"]
@@ -17,7 +17,7 @@ primaryKeyword: "How do I stop live scores on my iPhone Lock Screen without unfo
 secondaryKeywords: []
 searchIntent: "Checking live scores each time the screen wakes"
 targetAudience: "Women with ADHD who use an iPhone"
-relatedPosts: ["iphone-turn-off-raise-to-wake", "mute-iphone-app-one-hour"]
+relatedPosts: ["iphone-turn-off-raise-to-wake", "mute-iphone-app-one-hour", "stop-doomscrolling-adhd"]
 sources: ["https://support.apple.com/guide/apple-sports-app/manage-my-sports-apd53158ab1f/web", "https://support.apple.com/guide/iphone/access-features-from-the-lock-screen-iphcd5c65ccf/27/ios/27"]
 ctaType: "none"
 reviewStatus: "approved"

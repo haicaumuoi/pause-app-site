@@ -1,12 +1,12 @@
 ---
-title: "How to stop your iPhone screen from lighting up when you lift it"
+title: "How to turn off Raise to Wake on iPhone"
 slug: "iphone-turn-off-raise-to-wake"
-description: "Turn off Raise to Wake, then use a simple desk test to tell whether a tap or the Always-On display is keeping your Lock Screen visible."
-excerpt: "Turn off Raise to Wake, then use a simple desk test to tell whether a tap or the Always-On display is keeping your Lock Screen visible."
+description: "Go to Settings → Display & Brightness and turn off Raise to Wake. If your locked iPhone still lights up, try this quick test for Tap to Wake and Always On Display."
+excerpt: "Go to Settings → Display & Brightness and turn off Raise to Wake. If your locked iPhone still lights up, try this quick test for Tap to Wake and Always On Display."
 locale: "en-US"
 author: "Pause"
 publishedAt: "2026-12-15T02:34:36Z"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-27"
 status: "published"
 category: "Display"
 tags: ["iPhone", "Display"]
@@ -17,7 +17,7 @@ primaryKeyword: "how to turn off raise to wake on iPhone"
 secondaryKeywords: []
 searchIntent: "move a phone without lighting up the Lock Screen"
 targetAudience: "Women with ADHD who use an iPhone"
-relatedPosts: ["iphone-turn-off-badges", "iphone-focus-home-screen"]
+relatedPosts: ["iphone-turn-off-badges", "iphone-focus-home-screen", "phone-checking"]
 sources: ["https://support.apple.com/guide/iphone/wake-unlock-and-lock-iph5a0b5b9c5/27/ios/27", "https://support.apple.com/en-gb/guide/iphone/iph7117338a8/26/ios/26"]
 ctaType: "none"
 reviewStatus: "approved"
@@ -45,3 +45,5 @@ Here’s what you can change in [the Always On Display settings](https://support
 - If you want the locked screen dark while the phone sits on your desk, turn off **Always On Display**.
 
 Try lifting the phone again. If the screen stays dark until a new text arrives, the lift setting is working. Incoming alerts can still light up the screen.
+
+If you still find yourself unlocking the phone out of habit, [check which app you open first](https://www.pauseadhd.app/blog/iphone-screen-time-pickups/). You can then [put a pause before that app](https://www.pauseadhd.app/blog/adhd-app-blockers/) and keep your Lock Screen available for messages.

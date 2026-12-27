@@ -1,12 +1,12 @@
 ---
-title: "How to turn off YouTube Autoplay on your iPhone"
+title: "How to turn off YouTube Autoplay on iPhone"
 slug: "youtube-autoplay-iphone"
-description: "Stop the next YouTube video from starting on its own. If videos play while you browse search results, there’s a separate switch for that."
-excerpt: "The switch that stops the next video won’t stop a silent preview in your search results."
+description: "Turn off Autoplay to stop the next video from starting. Still seeing videos play in search results? Change Playback in feeds separately."
+excerpt: "Turn off Autoplay to stop the next video from starting. Still seeing videos play in search results? Change Playback in feeds separately."
 locale: "en-US"
 author: "Pause"
 publishedAt: "2026-12-14T01:04:14Z"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-27"
 status: "published"
 category: "YouTube"
 tags: ["iPhone", "YouTube", "Autoplay"]
@@ -17,7 +17,7 @@ primaryKeyword: "how to turn off YouTube autoplay on iPhone"
 secondaryKeywords: ["YouTube playback in feeds iPhone"]
 searchIntent: "stop automatic video starts in the YouTube app"
 targetAudience: "Women with ADHD who use an iPhone"
-relatedPosts: ["iphone-sleep-timer", "iphone-app-limits"]
+relatedPosts: ["iphone-sleep-timer", "iphone-app-limits", "adhd-app-blockers"]
 sources: ["https://support.google.com/youtube/answer/6327615?hl=en", "https://support.google.com/youtube/answer/7640367?hl=en&co=GENIE.Platform%3DiOS"]
 ctaType: "none"
 reviewStatus: "approved"

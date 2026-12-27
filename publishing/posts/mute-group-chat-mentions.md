@@ -1,12 +1,12 @@
 ---
-title: "How to mute an iPhone group chat and keep mention alerts"
+title: "How to mute a group chat on iPhone and keep mentions"
 slug: "mute-group-chat-mentions"
-description: "Quiet one busy iMessage thread, keep alerts for direct mentions and test the setting with a friend before you rely on it."
-excerpt: "Quiet one busy iMessage thread, keep alerts for direct mentions and test the setting with a friend before you rely on it."
+description: "Use Hide Alerts to quiet one iMessage group chat. Then check the setting that lets you know when someone mentions you by name."
+excerpt: "Use Hide Alerts to quiet one iMessage group chat. Then check the setting that lets you know when someone mentions you by name."
 locale: "en-US"
 author: "Pause"
 publishedAt: "2026-12-13T01:00:03Z"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-27"
 status: "published"
 category: "Messages"
 tags: ["iPhone", "Messages"]
@@ -17,7 +17,7 @@ primaryKeyword: "mute iMessage group chat except mentions"
 secondaryKeywords: []
 searchIntent: "mute one group while keeping mentions"
 targetAudience: "Women with ADHD who use an iPhone"
-relatedPosts: ["batching-notifications-study"]
+relatedPosts: ["batching-notifications-study", "phone-checking"]
 sources: ["https://support.apple.com/en-euro/guide/iphone/iph62faab6a4/ios", "https://support.apple.com/guide/iphone/group-conversations-iphb10c80fc5/27/ios/27"]
 ctaType: "none"
 reviewStatus: "approved"

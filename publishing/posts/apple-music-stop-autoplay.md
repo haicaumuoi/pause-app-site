@@ -1,12 +1,12 @@
 ---
-title: "How to make Apple Music stop at the end of an album"
+title: "How to turn off Apple Music AutoPlay on iPhone"
 slug: "apple-music-stop-autoplay"
-description: "When Apple Music keeps playing, the next song is a clue. Check AutoPlay, Repeat and the songs you queued yourself on your iPhone."
-excerpt: "When Apple Music keeps playing, the next song is a clue. Check AutoPlay, Repeat and the songs you queued yourself on your iPhone."
+description: "Open Playing Next to turn off AutoPlay. If music still plays after the last song, check whether Repeat is on or another track is in your queue."
+excerpt: "Open Playing Next to turn off AutoPlay. If music still plays after the last song, check whether Repeat is on or another track is in your queue."
 locale: "en-US"
 author: "Pause"
 publishedAt: "2026-12-17T01:03:47Z"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-27"
 status: "published"
 category: "Music"
 tags: ["iPhone", "Music"]

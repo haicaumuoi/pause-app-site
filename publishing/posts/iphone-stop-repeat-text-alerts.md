@@ -1,12 +1,12 @@
 ---
-title: "Why your iPhone buzzes twice for one text"
+title: "How to stop double text alerts on iPhone"
 slug: "iphone-stop-repeat-text-alerts"
-description: "Two alerts about two minutes apart can come from one message. Keep the first alert and stop the repeat without muting the conversation."
-excerpt: "Two alerts about two minutes apart can come from one message. Keep the first alert and stop the repeat without muting the conversation."
+description: "Does your iPhone buzz twice for one text? Set Repeat Alerts to Never in Messages notification settings to keep the first alert and skip the second."
+excerpt: "Does your iPhone buzz twice for one text? Set Repeat Alerts to Never in Messages notification settings to keep the first alert and skip the second."
 locale: "en-US"
 author: "Pause"
 publishedAt: "2026-12-19T01:07:42Z"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-27"
 status: "published"
 category: "Messages"
 tags: ["iPhone", "Messages"]
@@ -17,7 +17,7 @@ primaryKeyword: "Why does my iPhone buzz twice for one text?"
 secondaryKeywords: []
 searchIntent: "Returning to the phone after the second sound"
 targetAudience: "Women with ADHD who use an iPhone"
-relatedPosts: ["mute-group-chat-mentions", "mute-iphone-app-one-hour"]
+relatedPosts: ["mute-group-chat-mentions", "mute-iphone-app-one-hour", "iphone-screen-time-pickups"]
 sources: ["https://support.apple.com/en-asia/guide/iphone/iph62faab6a4/26/ios/26", "https://support.apple.com/en-euro/guide/iphone/iph62faab6a4/27/ios/27"]
 ctaType: "none"
 reviewStatus: "approved"
