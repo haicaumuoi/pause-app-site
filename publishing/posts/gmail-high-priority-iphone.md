@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-focus-allow-one-person", "iphone-turn-off-badges"]
 sources: ["https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DiOS&hl=en", "https://support.google.com/mail/answer/186543?hl=en"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

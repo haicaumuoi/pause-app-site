@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["gmail-snooze-iphone", "gmail-high-priority-iphone"]
 sources: ["https://support.google.com/mail/answer/16594169?co=GENIE.Platform%3DiOS&hl=en"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

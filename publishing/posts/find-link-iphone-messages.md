@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["mute-group-chat-mentions", "iphone-reminder-when-messaging"]
 sources: ["https://support.apple.com/en-us/111116", "https://support.apple.com/en-gw/guide/iphone/iph17c111fb6/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

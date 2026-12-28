@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-focus-home-screen", "iphone-focus-allow-one-person"]
 sources: ["https://slack.com/help/articles/214908388-Pause-your-Slack-notifications"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

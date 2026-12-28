@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-mail-mute-thread", "gmail-high-priority-iphone"]
 sources: ["https://support.apple.com/en-us/104971"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

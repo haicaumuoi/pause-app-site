@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-send-later-imessage", "reply-from-iphone-lock-screen"]
 sources: ["https://support.apple.com/guide/iphone/take-and-edit-photos-or-videos-iph3d039f23/27/ios/27", "https://support.apple.com/en-us/104982"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

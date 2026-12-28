@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-sleep-timer"]
 sources: ["https://support.apple.com/en-us/109336", "https://support.apple.com/en-us/109332"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

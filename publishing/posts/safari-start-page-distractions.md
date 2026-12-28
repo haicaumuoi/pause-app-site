@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["safari-hide-distracting-items", "safari-reading-list-offline"]
 sources: ["https://support.apple.com/guide/iphone/customize-your-safari-settings-iphb3100d149/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

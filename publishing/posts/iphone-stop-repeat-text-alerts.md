@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["mute-group-chat-mentions", "mute-iphone-app-one-hour", "iphone-screen-time-pickups"]
 sources: ["https://support.apple.com/en-asia/guide/iphone/iph62faab6a4/26/ios/26", "https://support.apple.com/en-euro/guide/iphone/iph62faab6a4/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

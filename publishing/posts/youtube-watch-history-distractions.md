@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["youtube-autoplay-iphone", "youtube-shorts-limit-iphone"]
 sources: ["https://support.google.com/youtube/answer/95725?co=GENIE.Platform%3DiOS&hl=en"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

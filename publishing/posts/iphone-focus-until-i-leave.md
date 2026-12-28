@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-focus-allow-one-person", "iphone-focus-home-screen"]
 sources: ["https://support.apple.com/guide/iphone/turn-a-focus-on-or-off-iph5c3f5b77b/27/ios/27", "https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

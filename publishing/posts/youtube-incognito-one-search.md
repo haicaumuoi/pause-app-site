@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["youtube-watch-history-distractions", "show-fewer-youtube-shorts-iphone"]
 sources: ["https://support.google.com/youtube/answer/9040743?co=GENIE.Platform%3DiOS&hl=en", "https://support.google.com/youtube/answer/57741?co=GENIE.Platform%3DiOS&hl=en", "https://support.apple.com/guide/iphone/add-links-iph908d1558b/ios"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

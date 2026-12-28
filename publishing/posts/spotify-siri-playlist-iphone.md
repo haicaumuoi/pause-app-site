@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["airpods-stop-siri-reading-texts", "iphone-morning-screen-time"]
 sources: ["https://support.spotify.com/us/article/siri-and-spotify/", "https://support.apple.com/guide/iphone/change-siri-settings-iphc28624b81abc/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

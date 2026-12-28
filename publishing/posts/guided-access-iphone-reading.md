@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["safari-reader-iphone", "iphone-focus-home-screen"]
 sources: ["https://support.apple.com/en-us/111795"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

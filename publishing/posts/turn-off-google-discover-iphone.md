@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["safari-start-page-distractions", "safari-reader-iphone"]
 sources: ["https://support.google.com/websearch/answer/9504726?hl=en&co=GENIE.Platform%3DiOS", "https://support.google.com/chrome/answer/11032183?co=GENIE.Platform%3DiOS&hl=en"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

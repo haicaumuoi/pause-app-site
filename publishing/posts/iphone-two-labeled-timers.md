@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-sleep-timer", "phone-checking"]
 sources: ["https://support.apple.com/guide/iphone/set-timers-iph8241d6b2a/26/ios/26", "https://support.apple.com/guide/iphone/set-timers-iph8241d6b2a/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

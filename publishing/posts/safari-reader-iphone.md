@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["stop-doomscrolling-adhd"]
 sources: ["https://support.apple.com/en-mide/guide/iphone/iphdc30e3b86/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["mute-group-chat-mentions", "iphone-turn-off-badges"]
 sources: ["https://support.signal.org/hc/en-us/articles/360043273491-In-App-Notification-Options", "https://support.signal.org/hc/en-us/articles/360049726672--Mentions-in-Group-Chats"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

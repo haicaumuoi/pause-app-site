@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-sleep-timer", "iphone-app-limits", "adhd-app-blockers"]
 sources: ["https://support.google.com/youtube/answer/6327615?hl=en", "https://support.google.com/youtube/answer/7640367?hl=en&co=GENIE.Platform%3DiOS"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

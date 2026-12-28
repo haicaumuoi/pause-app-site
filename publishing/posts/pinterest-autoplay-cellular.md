@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["youtube-autoplay-iphone", "video-switching-boredom-study"]
 sources: ["https://help.pinterest.com/en/article/video-on-pinterest"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["signal-muted-group-mentions-iphone", "slack-notification-schedule-iphone"]
 sources: ["https://support.discord.com/hc/en-us/articles/215253258-Notifications-Settings-101"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

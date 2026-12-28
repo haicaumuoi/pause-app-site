@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["safari-reader-iphone", "safari-reading-list-offline"]
 sources: ["https://support.apple.com/guide/iphone/listen-to-a-webpage-iph449fc616c/ios", "https://support.apple.com/guide/iphone/hear-whats-on-the-screen-or-typed-iph96b214f0/ios"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 
