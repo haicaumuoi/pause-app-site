@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["scheduled-summary-iphone", "youtube-take-a-break-iphone"]
 sources: ["https://support.google.com/youtube/answer/9012820?co=GENIE.Platform%3DiOS&hl=en", "https://support.google.com/youtube/answer/3382248?co=GENIE.Platform%3DiOS&hl=en"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

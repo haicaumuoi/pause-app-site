@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["apple-watch-notifications-iphone", "mute-group-chat-mentions"]
 sources: ["https://support.apple.com/en-us/102536"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

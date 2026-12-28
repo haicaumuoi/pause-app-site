@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-grocery-list-reminders", "iphone-location-reminder"]
 sources: ["https://support.apple.com/guide/iphone/work-with-templates-iph3735c6147/ios", "https://support.apple.com/en-us/119953"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

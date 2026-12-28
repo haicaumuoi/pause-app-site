@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-reminder-when-messaging", "iphone-grocery-list-reminders"]
 sources: ["https://support.apple.com/en-us/102484", "https://support.apple.com/en-vn/guide/iphone/iphec7a1de82/ios"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

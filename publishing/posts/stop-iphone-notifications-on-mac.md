@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["apple-watch-notifications-iphone", "slack-notification-schedule-iphone"]
 sources: ["https://support.apple.com/en-us/120684"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["batching-notifications-study", "mute-iphone-app-one-hour"]
 sources: ["https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["mute-iphone-app-one-hour", "turn-off-google-discover-iphone"]
 sources: ["https://support.reddithelp.com/hc/en-us/articles/360043033972-How-do-I-turn-off-trending-notifications", "https://support.reddithelp.com/hc/en-us/articles/17098769739156-Official-Reddit-App-FAQ-for-iOS", "https://support.reddithelp.com/hc/en-us/articles/360043043552-What-s-the-difference-between-r-all-r-popular-news-and-my-home-feed"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

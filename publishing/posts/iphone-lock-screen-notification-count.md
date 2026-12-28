@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-turn-off-badges", "iphone-turn-off-raise-to-wake"]
 sources: ["https://support.apple.com/en-us/108781"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

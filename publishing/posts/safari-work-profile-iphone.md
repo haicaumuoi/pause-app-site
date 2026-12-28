@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["safari-start-page-distractions", "block-social-media-website-iphone"]
 sources: ["https://support.apple.com/guide/iphone/create-multiple-safari-profiles-iphd27a9ff22/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

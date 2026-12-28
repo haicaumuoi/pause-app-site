@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-reminder-when-messaging"]
 sources: ["https://support.apple.com/en-us/105086"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

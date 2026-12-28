@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-reminder-when-messaging", "iphone-send-later-imessage"]
 sources: ["https://support.apple.com/en-us/104995", "https://support.apple.com/en-mide/guide/iphone/iph6d01d862/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

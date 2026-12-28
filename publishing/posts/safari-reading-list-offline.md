@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["safari-reader-iphone"]
 sources: ["https://support.apple.com/en-lamr/guide/iphone/iph1a4721132/26/ios/26", "https://support.apple.com/en-euro/guide/iphone/iph1a4721132/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

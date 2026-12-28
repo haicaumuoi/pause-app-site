@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-sleep-timer", "stop-scrolling-in-bed-iphone"]
 sources: ["https://help.netflix.com/en/node/121518", "https://help.netflix.com/en/node/2102"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

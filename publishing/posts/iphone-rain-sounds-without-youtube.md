@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-sleep-timer", "youtube-autoplay-iphone"]
 sources: ["https://support.apple.com/guide/iphone/play-background-sounds-iphb2cfa052c/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

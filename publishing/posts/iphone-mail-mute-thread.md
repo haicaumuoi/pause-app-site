@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["gmail-high-priority-iphone", "mute-group-chat-mentions"]
 sources: ["https://support.apple.com/guide/iphone/set-email-notifications-iphc13a970c8/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

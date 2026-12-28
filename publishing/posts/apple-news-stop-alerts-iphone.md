@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["stop-doomscrolling-adhd", "scheduled-summary-iphone"]
 sources: ["https://support.apple.com/guide/iphone/get-news-notifications-and-newsletters-iphe9661f86c/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

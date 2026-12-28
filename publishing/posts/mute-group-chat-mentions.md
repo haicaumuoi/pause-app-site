@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["batching-notifications-study", "phone-checking"]
 sources: ["https://support.apple.com/en-euro/guide/iphone/iph62faab6a4/ios", "https://support.apple.com/guide/iphone/group-conversations-iphb10c80fc5/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-reminder-when-messaging", "iphone-sleep-timer"]
 sources: ["https://support.apple.com/en-ca/guide/iphone/iph5ae9a7be6/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

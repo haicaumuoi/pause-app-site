@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["iphone-turn-off-raise-to-wake", "mute-iphone-app-one-hour", "stop-doomscrolling-adhd"]
 sources: ["https://support.apple.com/guide/apple-sports-app/manage-my-sports-apd53158ab1f/web", "https://support.apple.com/guide/iphone/access-features-from-the-lock-screen-iphcd5c65ccf/27/ios/27"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 

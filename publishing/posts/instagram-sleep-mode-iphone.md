@@ -20,6 +20,7 @@ targetAudience: "Women with ADHD who use an iPhone"
 relatedPosts: ["stop-scrolling-in-bed-iphone", "iphone-focus-allow-one-person"]
 sources: ["https://about.fb.com/news/2023/01/instagram-quiet-mode-manage-your-time-and-focus/"]
 ctaType: "none"
+noindex: true
 reviewStatus: "approved"
 ---
 
