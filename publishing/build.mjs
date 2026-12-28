@@ -72,7 +72,7 @@ const indexedPosts=posts.filter(p=>!p.noindex)
 const write=(f,s)=>{const dest=path.join(out,f);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,s)}
 fs.rmSync(out,{recursive:true,force:true})
 fs.mkdirSync(out)
-for(const f of ['fonts','img','stickers.js','robots.txt'])fs.cpSync(path.join(root,f),path.join(out,f),{recursive:true})
+for(const f of ['fonts','img','pins','stickers.js','robots.txt'])if(fs.existsSync(path.join(root,f)))fs.cpSync(path.join(root,f),path.join(out,f),{recursive:true})
 for(const f of ['index.html','privacy/index.html','terms/index.html','support/index.html']){
  let html=read(path.join(root,f)).replace(/<script defer src="\/_vercel\/[^"]+"><\/script>/g,'')
  if(f==='index.html'&&indexedPosts.length&&!html.includes('href="blog/"')){
